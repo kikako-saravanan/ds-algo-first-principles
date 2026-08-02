@@ -11,32 +11,32 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Easy to Use',
+    title: 'First Principles Approach',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Learn data structures and algorithms from the ground up. Understand
+        the fundamental concepts that power modern software systems.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: 'Problem-Solving Techniques',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Master algorithmic thinking and problem-solving strategies. Learn to
+        break down complex problems into manageable solutions.
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: 'Real-World Applications',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Apply DS & Algo concepts to real interview questions and production
+        scenarios. Build a strong foundation for technical interviews.
       </>
     ),
   },
